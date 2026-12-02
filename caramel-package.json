@@ -1,0 +1,9 @@
+{
+  "name": "caramel/octane",
+  "version": "0.1.0",
+  "description": "High-performance persistent application server for Caramel — C++ port of Laravel Octane",
+  "require": {},
+  "providers": ["caramel::octane::OctaneServiceProvider"],
+  "config": "config.hpp",
+  "migrations": []
+}
